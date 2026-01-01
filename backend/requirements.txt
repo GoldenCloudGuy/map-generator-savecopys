@@ -1,0 +1,5 @@
+# Backend dependencies
+# Most functionality uses Python standard library only
+# Optional: cairosvg for PDF generation (if needed)
+# cairosvg
+

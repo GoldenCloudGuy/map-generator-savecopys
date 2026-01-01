@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build outputs
+dist/
+build/
+*.stl
+*.obj
+*.svg
+*.pdf
+
+# Logs
+*.log
+backend.log
+logs/
+
+# Local data
+local-maps/
+local-requests/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Blender
+*.blend1
+*.blend2
